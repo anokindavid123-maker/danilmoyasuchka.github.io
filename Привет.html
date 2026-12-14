@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Привет</title>
+<meta name="claude:search" content="Шуточная одностраничная страница: при заходе посетителя встречает крупная грубая надпись на русском языке на весь экран. Минималистичный контрастный дизайн, один заголовок по центру.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+  :root {
+    --bg: #f2f0e8;
+    --fg: #c4161c;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #14110f; --fg: #ff4b4b; color-scheme: dark; }
+  }
+  :root[data-theme="dark"] { --bg: #14110f; --fg: #ff4b4b; color-scheme: dark; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: var(--bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 5vw;
+  }
+  h1 {
+    margin: 0;
+    color: var(--fg);
+    font-family: Impact, "Arial Black", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 900;
+    font-size: clamp(2.6rem, 13vw, 11rem);
+    line-height: 0.95;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: -0.01em;
+  }
+</style>
+</head>
+<body>
+  <h1>пошел нахуй</h1>
+</body>
+</html>
